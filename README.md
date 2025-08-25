@@ -131,7 +131,7 @@ bjhsp/
 #### 1. 获取项目代码
 ```bash
 # 方式1: Git克隆
-git clone https://github.com/YOUR_USERNAME/bjhsp.git
+git clone https://github.com/zhangchuangyedegit/bjhsp.git
 cd bjhsp
 
 # 方式2: 直接下载并解压
@@ -644,7 +644,7 @@ netstat -ano | findstr :8005
 
 如果这个项目对您有帮助，请给我们一个 ⭐️ **Star**！
 
-[![GitHub stars](https://img.shields.io/github/stars/YOUR_USERNAME/bjhsp.svg?style=social&label=Star)](https://github.com/YOUR_USERNAME/bjhsp)
-[![GitHub forks](https://img.shields.io/github/forks/YOUR_USERNAME/bjhsp.svg?style=social&label=Fork)](https://github.com/YOUR_USERNAME/bjhsp)
+[![GitHub stars](https://img.shields.io/github/stars/zhangchuangyedegit/bjhsp.svg?style=social&label=Star)](https://github.com/zhangchuangyedegit/bjhsp)
+[![GitHub forks](https://img.shields.io/github/forks/zhangchuangyedegit/bjhsp.svg?style=social&label=Fork)](https://github.com/zhangchuangyedegit/bjhsp)
 
 </div>
