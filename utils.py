@@ -5,7 +5,8 @@ from text_processor import TextVectorizer
 vectorizer = TextVectorizer()
 
 # 导出其他共享工具或配置
-DEEPSEEK_API_KEY = "sk-a6d2da9cbeaf4cf59512a993de770cbd"
+# 从环境变量读取DeepSeek API密钥，如果没有设置则使用空字符串
+DEEPSEEK_API_KEY = os.getenv('DEEPSEEK_API_KEY', '')
 
 # 确保中文显示正常
 os.environ['PYTHONIOENCODING'] = 'utf-8'
