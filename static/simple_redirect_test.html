@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>简单重定向测试</title>
+</head>
+<body>
+    <h1>简单重定向测试</h1>
+    <p>本页面将测试window.location.replace的重定向功能。</p>
+    <script>
+        // 清除localStorage
+        localStorage.clear();
+        console.log('已清除localStorage');
+
+        // 检查登录状态
+        const isLoggedIn = localStorage.getItem('isLoggedIn');
+        console.log('isLoggedIn值:', isLoggedIn);
+
+        // 执行重定向
+        if (isLoggedIn !== 'true') {
+            console.log('未登录，重定向到登录页面');
+            window.location.replace('/static/login.html');
+        }
+    </script>
+</body>
+</html>

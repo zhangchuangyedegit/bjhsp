@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>认证测试页面</title>
+    <script>
+        // 检测并清除可能导致问题的本地存储项
+        console.log('检测本地存储...');
+        if (localStorage.getItem('redirect_url')) {
+            console.log('发现异常重定向URL:', localStorage.getItem('redirect_url'));
+            localStorage.removeItem('redirect_url');
+            console.log('已清除异常重定向URL');
+        }
+
+        // 检查登录状态 - 同时检查token和isLoggedIn
+        const token = localStorage.getItem('token');
+        const isLoggedIn = localStorage.getItem('isLoggedIn') === 'true';
+        console.log('登录状态:', isLoggedIn);
+        console.log('Token存在:', !!token);
+
+        // 如果已登录且有token，重定向到管理员后台
+        if (isLoggedIn && token) {
+            console.log('已登录且有token，重定向到管理员后台');
+            window.location.href = '/static/admin_dashboard.html';
+        } else {
+            // 确保状态一致
+            localStorage.setItem('isLoggedIn', 'false');
+            console.log('未登录或token不存在，重定向到登录页面');
+            window.location.href = '/static/login.html';
+        }
+    </script>
+</head>
+<body>
+    <h1>认证测试页面</h1>
+    <p>如果您看到此页面，说明系统正在重定向到错误的URL。</p>
+    <p>页面将自动重定向到正确的位置...</p>
+</body>
+</html>
